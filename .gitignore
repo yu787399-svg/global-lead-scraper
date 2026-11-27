@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# 采集输出（不入库）
+*.csv
+*.xlsx
+_global_queue.json
+_*_results/
+*/**/*.csv

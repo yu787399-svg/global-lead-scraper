@@ -1,0 +1,9 @@
+country,city,company,phone,email,website,category,address,rating,reviews,source,first_seen
+Germany,Berlin,Sample E-Bike GmbH,+49-30-1234567,info@example-ebike.de,https://example-ebike.de,electric_bike shop,"Musterstrasse 12, Berlin",4.6,128,google_maps,2026-11-27
+Germany,Munich,Sample Pedelec Store,+49-89-7654321,contact@example-pedelec.de,https://example-pedelec.de,pedelec shop,"Beispielweg 8, Munich",4.4,76,google_maps,2026-11-27
+France,Lyon,Sample Vélo Électrique SARL,+33-4-12345678,hello@example-velo.fr,https://example-velo.fr,electric bike dealer,"12 Rue Exemple, Lyon",4.7,203,google_maps,2026-11-27
+Spain,Madrid,Sample Moto Eléctrica SL,+34-91-1234567,ventas@example-moto.es,https://example-moto.es,electric motorcycle dealer,"Calle Ejemplo 45, Madrid",4.2,58,google_maps,2026-11-27
+Brazil,São Paulo,Sample Bikes Ltda,+55-11-1234-5678,contato@example-bikes.com.br,https://example-bikes.com.br,ebike store,"Av. Exemplo 900, São Paulo",4.5,341,google_maps,2026-11-27
+Russia,Moscow,Sample ElectroMoto LLC,+7-495-123-45-67,sales@example-moto.ru,https://example-moto.ru,electric motorcycle shop,"ul. Primernaya 3, Moscow",4.3,97,google_maps,2026-11-27
+Turkey,Istanbul,Sample E-Scooter Ltd,+90-212-123-45-67,info@example-scooter.com.tr,https://example-scooter.com.tr,offroad motorcycle dealer,"Örnek Cad. 21, Istanbul",4.1,64,google_maps,2026-11-27
+Mexico,Guadalajara,Sample Bicis Eléctricas SA,+52-33-1234-5678,hola@example-bicis.mx,https://example-bicis.mx,electric bike shop,"Av. Ejemplo 77, Guadalajara",4.6,152,google_maps,2026-11-27
