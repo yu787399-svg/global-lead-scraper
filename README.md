@@ -13,8 +13,12 @@
 > 边抓边存 CSV，支持断点续跑与多进程分片 —— 适合外贸找客户、市场调研、门店/经销商挖掘。
 
 <p align="center">
+  <a href="https://yu787399-svg.github.io/tuoke-platform/">
+    <img src="https://img.shields.io/badge/🚀_访问拓客平台官网-_WhatsApp_/_TG_/_IG_全自动获客-ff6b35?style=for-the-badge" alt="拓客平台官网">
+  </a>
+  &nbsp;
   <a href="https://github.com/yu787399-svg/tuoke-platform/releases/latest">
-    <img src="https://img.shields.io/badge/🚀_外贸拓客神器-WhatsApp_/_TG_/_IG_全自动获客-ff6b35?style=for-the-badge" alt="拓客平台">
+    <img src="https://img.shields.io/badge/⬇️_直接下载-2ea44f?style=for-the-badge" alt="直接下载">
   </a>
 </p>
 
@@ -178,8 +182,8 @@ Google Maps 对同一 IP 有频率限制。降低并发、加随机延迟，或�
 我自己在用的配套工具是 **拓客平台**，把「找客户 → 打招呼 → AI 接待 → 跟进」全流程自动化：
 
 <p align="center">
-  <a href="https://github.com/yu787399-svg/tuoke-platform/releases/latest">
-    <img src="https://img.shields.io/badge/⬇️_免费下载_拓客平台_v3.5.2-Windows_免安装-2ea44f?style=for-the-badge" alt="下载拓客平台">
+  <a href="https://yu787399-svg.github.io/tuoke-platform/">
+    <img src="https://img.shields.io/badge/🎁_注册送_3_天试用-访问官网了解详情-2ea44f?style=for-the-badge" alt="访问拓客平台官网">
   </a>
 </p>
 
@@ -189,7 +193,8 @@ Google Maps 对同一 IP 有频率限制。降低并发、加随机延迟，或�
 - **客户管理 / 批量群发 / 数据导出 / 产品管理**：采集来的线索可直接导入使用
 - **运行环境**：Windows 10/11，解压即用，无需安装
 
-> 下载地址：<https://github.com/yu787399-svg/tuoke-platform/releases/latest>
+> 官方网站：<https://yu787399-svg.github.io/tuoke-platform/>
+> 直接下载：<https://github.com/yu787399-svg/tuoke-platform/releases/latest>
 > 使用问题 / 定制需求：微信 **787399052**
 
 ---
