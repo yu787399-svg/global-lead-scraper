@@ -13,8 +13,12 @@
 > with resume support and multi-process sharding — built for export sales prospecting and market research.
 
 <p align="center">
+  <a href="https://yu787399-svg.github.io/tuoke-platform/">
+    <img src="https://img.shields.io/badge/🚀_Outreach_Platform_Website-WhatsApp_/_TG_/_IG_Automation-ff6b35?style=for-the-badge" alt="Outreach Platform Website">
+  </a>
+  &nbsp;
   <a href="https://github.com/yu787399-svg/tuoke-platform/releases/latest">
-    <img src="https://img.shields.io/badge/🚀_Outreach_Platform-WhatsApp_/_TG_/_IG_Automation-ff6b35?style=for-the-badge" alt="Outreach Platform">
+    <img src="https://img.shields.io/badge/⬇️_Direct_Download-2ea44f?style=for-the-badge" alt="Direct Download">
   </a>
 </p>
 
@@ -170,8 +174,8 @@ Scraping is only step one. Turning those leads into orders takes outreach and fa
 The tool I use alongside this crawler is **Outreach Platform**, which automates the whole loop: find → greet → AI reply → follow up.
 
 <p align="center">
-  <a href="https://github.com/yu787399-svg/tuoke-platform/releases/latest">
-    <img src="https://img.shields.io/badge/⬇️_Download_Outreach_Platform_v3.5.2-Windows_Portable-2ea44f?style=for-the-badge" alt="Download">
+  <a href="https://yu787399-svg.github.io/tuoke-platform/">
+    <img src="https://img.shields.io/badge/🎁_Sign_up_free-3_day_trial-2ea44f?style=for-the-badge" alt="Visit Outreach Platform">
   </a>
 </p>
 
@@ -181,7 +185,8 @@ The tool I use alongside this crawler is **Outreach Platform**, which automates 
 - **Customer management / bulk sending / data export / product management**
 - **Runs on**: Windows 10/11, portable, no installation
 
-> Download: <https://github.com/yu787399-svg/tuoke-platform/releases/latest>
+> Official site: <https://yu787399-svg.github.io/tuoke-platform/>
+> Direct download: <https://github.com/yu787399-svg/tuoke-platform/releases/latest>
 > Support / customization: WeChat **787399052**
 
 ---
